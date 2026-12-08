@@ -1,0 +1,97 @@
+{
+  "examples": 9237,
+  "recipes": 4640,
+  "tokens": 977579,
+  "changed_tokens": 69182,
+  "changed_token_fraction": 0.07076870513789678,
+  "changed_examples": 4928,
+  "old_entities": {
+    "INGREDIENT": 109607,
+    "ACTION": 39939,
+    "QUANTITY": 38752,
+    "UNIT": 36038,
+    "DURATION": 6116
+  },
+  "new_entities": {
+    "INGREDIENT": 128614,
+    "ACTION": 72275,
+    "QUANTITY": 39866,
+    "UNIT": 36375,
+    "DURATION": 6358
+  },
+  "added": {
+    "ACTION": 32336,
+    "INGREDIENT": 24891,
+    "QUANTITY": 1116,
+    "DURATION": 242,
+    "UNIT": 337
+  },
+  "removed": {
+    "INGREDIENT": 5884,
+    "QUANTITY": 2
+  },
+  "old_tags": {
+    "O": 676637,
+    "B-INGREDIENT": 109607,
+    "B-ACTION": 39939,
+    "B-QUANTITY": 38752,
+    "B-UNIT": 36038,
+    "I-INGREDIENT": 20785,
+    "I-UNIT": 32093,
+    "B-DURATION": 6116,
+    "I-DURATION": 10455,
+    "I-QUANTITY": 7157
+  },
+  "new_tags": {
+    "O": 614409,
+    "B-ACTION": 72275,
+    "B-INGREDIENT": 128614,
+    "I-INGREDIENT": 29468,
+    "B-QUANTITY": 39866,
+    "B-UNIT": 36375,
+    "I-UNIT": 32325,
+    "B-DURATION": 6358,
+    "I-DURATION": 10626,
+    "I-QUANTITY": 7263
+  },
+  "transitions": {
+    "O -> B-ACTION": 32310,
+    "O -> B-INGREDIENT": 24811,
+    "O -> I-INGREDIENT": 3979,
+    "B-INGREDIENT -> O": 1062,
+    "B-INGREDIENT -> I-INGREDIENT": 4746,
+    "O -> B-QUANTITY": 1116,
+    "O -> B-UNIT": 337,
+    "O -> B-DURATION": 242,
+    "O -> I-DURATION": 171,
+    "O -> I-UNIT": 232,
+    "O -> I-QUANTITY": 106,
+    "I-INGREDIENT -> B-INGREDIENT": 30,
+    "B-INGREDIENT -> B-ACTION": 26,
+    "I-INGREDIENT -> O": 12,
+    "B-QUANTITY -> O": 2
+  },
+  "rules": {
+    "action_morphology": 32325,
+    "ingredient_variants": 128114,
+    "action_lexicon": 39939,
+    "number_unit": 72073,
+    "duration_regex": 6116,
+    "hyphen_exact": 500,
+    "qualitative": 2420,
+    "words_before_ingredient": 517,
+    "quantity_words": 674,
+    "duration_words": 242,
+    "before_ingredient": 557,
+    "grater_context": 11
+  },
+  "experiment": "EXP-007E",
+  "seconds": 94.71656170000642,
+  "train_sha256": "77a230b4102a26d4887563bd0e3d765f710248b55bf38476ce59c7bdb4545b4f",
+  "old_sha256": "4ee71509ced56779c676ee0f92e3d4a6970cbb9c2717c95a4ee82dc08ca595f2",
+  "new_sha256": "8cbffdf93d445ba63f39a32e778b9a37302014edc3bf104c9123a18d9014ecfc",
+  "versions": {
+    "pymorphy3": "2.0.6",
+    "pymorphy3-dicts-ru": "2.4.417150.4580142"
+  }
+}

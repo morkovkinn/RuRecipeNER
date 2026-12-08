@@ -1,0 +1,67 @@
+{
+  "source": "recipes.csv",
+  "sha256": "696cc17192a38d39cb9fea62ca56e93d23800c051e9ef81136f6d38f87e120ce",
+  "seed": 42,
+  "rows": 5800,
+  "columns": [
+    "ingredients",
+    "name",
+    "recipe_text",
+    "url"
+  ],
+  "defects": {
+    "missing_amount": 2900,
+    "non_numeric_amount": 836,
+    "empty_recipe_text": 50,
+    "repeated_8gram": 1131,
+    "repeated_sentence": 251
+  },
+  "rows_flagged": 4023,
+  "ingredient_entries": 51011,
+  "unique_normalized_names": 771,
+  "amount_types": {
+    "integer": 37534,
+    "missing": 6800,
+    "decimal": 2454,
+    "non_numeric_or_other": 1623,
+    "fraction": 1725,
+    "range": 875
+  },
+  "text_chars": {
+    "min": 0,
+    "median": 789.0,
+    "mean": 945.86,
+    "p95": 2108,
+    "max": 26185
+  },
+  "text_tokens": {
+    "min": 0,
+    "median": 116.5,
+    "mean": 140.1,
+    "p95": 318,
+    "max": 4005
+  },
+  "ingredients_per_recipe": {
+    "min": 1,
+    "median": 9.0,
+    "mean": 8.79,
+    "p95": 14,
+    "max": 30
+  },
+  "exact_duplicate_extra_rows": {},
+  "near_duplicate_pairs": 0,
+  "near_candidate_pairs": 334,
+  "near_method": "5-token shingle Jaccard >= 0.8; same normalized title or ingredient-name set; not exhaustive",
+  "manual_sample_rows": [
+    5239,
+    913,
+    205,
+    2254,
+    2007,
+    1829,
+    1144,
+    840,
+    5544,
+    4468
+  ]
+}
