@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+.venv_*/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/raw/
+data/processed/
+data/splits/
+data/annotated/
+
+# Data quality reports
+quality/
+audit/
+audit_after/
+
+# Experimental artifacts
+reports/
+
+# Model weights
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Operating systems
+.DS_Store
+Thumbs.db
+# Additional virtual environments
+.venv_*/
