@@ -1,0 +1,11 @@
+﻿id,name,raw_chars,clean_chars,removed_blocks,residual_repeat,notes,reviewer
+205,"Декорирование капкейков ""Снеговик"" и ""Ёлочная игрушка""",8765,3193,24,True,Тройные короткие повторы; дополнительные продукты для декора.,assistant; human confirmation pending
+840,Сибас с чесночным конфи и тархуном,3467,1421,12,True,Тройные повторы; варианты подачи.,assistant; human confirmation pending
+913,Простой ужин,2813,937,8,False,Видимых повторов нет; дополнительные продукты для формы и подачи.,assistant; human confirmation pending
+1144,Маринованные кальмары,1994,816,8,True,Тройной повтор нарезки; основной состав согласован.,assistant; human confirmation pending
+1829,Помидоры половинками на зиму с петрушкой,510,510,0,False,"Уксус: 4 в списке, 3–4 в инструкции; заголовок в конце.",assistant; human confirmation pending
+2007,"Салат ""Проглоти язык""",636,636,0,False,"Дополнительные специи, альтернативы, URL и заголовок.",assistant; human confirmation pending
+2254,"Куриные бедра, запеченные в сливках с тыквой",1694,592,8,True,Тройной повтор добавления сливок; петрушка вне списка.,assistant; human confirmation pending
+4468,Медовые рогалики с фруктовым пюре,663,663,0,False,Пюре обозначено как начинка; заголовок в конце.,assistant; human confirmation pending
+5239,Каннеллони с фаршем,2768,1582,6,True,Много коротких тройных повторов; соль и перец вне списка.,assistant; human confirmation pending
+5544,Деревенский салат,244,244,0,False,Айсберг конкретизирует листья салата; заголовок в конце.,assistant; human confirmation pending
